@@ -4,6 +4,7 @@ published: 2026-06-14
 updated: 2026-06-14
 draft: false
 tags: []
+category: 随笔杂谈
 pinned: false
 comment: true
 encrypted: false
