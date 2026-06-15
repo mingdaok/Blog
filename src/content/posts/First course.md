@@ -3,8 +3,9 @@ title: 如何搭建自己的博客
 published: 2026-06-15
 updated: 2026-06-15
 draft: false
-description: 杂谈
-tags: []
+tags:
+  - 杂谈
+category: 随笔杂谈
 pinned: false
 comment: true
 encrypted: false
