@@ -3,7 +3,8 @@ title: 本人第一篇博客
 published: 2026-06-14
 updated: 2026-06-14
 draft: false
-tags: []
+tags:
+  - 杂谈
 category: 随笔杂谈
 pinned: false
 comment: true
