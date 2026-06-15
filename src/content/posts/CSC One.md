@@ -3,7 +3,8 @@ title: 关于第一次申请软著
 published: 2026-06-14
 updated: 2026-06-14
 draft: false
-tags: []
+tags:
+  - 杂谈
 category: 随笔杂谈
 pinned: false
 comment: true
