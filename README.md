@@ -1,383 +1,87 @@
-# 🌸 Mizuki
+# 🌸 My-blog (Mizuki Keystatic CMS 增强版)
 
-<img align='right' src='logo.png' width='200px' alt="Mizuki logo">
+基于出色的 [Mizuki](https://github.com/LyraVoid/Mizuki) 静态博客模板深度定制，保留了原版华丽的前端设计与动画，**革命性地引入了 [Keystatic CMS](https://keystatic.com/) 可视化后台管理系统**。从此告别繁琐的命令行和手动修改 Markdown/JSON 的烦恼，享受开箱即用的现代化博客管理体验！
 
-A modern, feature-rich static blog template built with [Astro](https://astro.build), featuring advanced functionality and beautiful design.
-
-[![Node.js >= 22](https://img.shields.io/badge/node.js-%3E%3D22-brightgreen)](https://nodejs.org/)
-[![pnpm >= 9](https://img.shields.io/badge/pnpm-%3E%3D9-blue)](https://pnpm.io/)
 [![Astro](https://img.shields.io/badge/Astro-6.3.8-orange)](https://astro.build/)
+[![Keystatic](https://img.shields.io/badge/Keystatic-CMS-blue)](https://keystatic.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-blue)](https://www.typescriptlang.org/)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg?logo=apache)](https://opensource.org/licenses/Apache-2.0)
 
-[**🖥️ Live Demo**](https://mizuki.mysqil.com/) | [**📝 Documentation**](https://docs.mizuki.mysqil.com/)
+## 🌟 核心差异与亮点（对比原版 Mizuki）
 
-🌏 **README Languages:**
-[**English**](./README.md) / [**中文**](./README.zh.md) / [**日本語**](./README.ja.md) / [**繁體中文**](./README.tw.md) /
+原版 Mizuki 是一个纯静态的 Astro 模板，需要通过命令行 `pnpm new-post` 创建文章，并通过代码编辑器手动修改 JSON 数据来维护特殊页面（如追番、相册、友链等）。
 
-Get started quickly with our comprehensive documentation. Whether you're customizing your theme, configuring features, or deploying to production, the documentation covers everything you need to launch your blog successfully.
+**本项目（修改版）的核心升级：**
 
-[📚 Read Full Documentation](https://docs.mizuki.mysqil.com/) →
+1. **🎨 接入全功能可视化后台 (Keystatic)**
+   - 访问 `/keystatic` 即可进入优美的可视化后台。
+   - 提供类似 Notion 的富文本/Markdown 编辑体验，完全无需打开代码编辑器即可完成所有内容的创作与管理。
+   
+2. **📊 全模块数据接管**
+   - 不仅仅是文章！后端的 Schema 深度定制，完美接管了 Mizuki 的**所有特殊页面**：
+     - 📝 **文章 (Posts)**：支持可视化编辑封面、标签、分类、置顶等所有元数据。
+     - 📺 **追番 (Anime)**：直接在后台添加番剧、封面和打分。
+     - 📖 **日记 (Diary)**：类似朋友圈的短动态管理。
+     - 🖼️ **相册 (Albums)**：直接上传照片库。
+     - 💻 **项目 (Projects)** & 🛠️ **技能 (Skills)**：轻松维护个人作品集。
+     - ⏳ **履历 (Timeline)**：可视化添加教育与工作经历。
+     - 🤝 **友链 (Friends)**：傻瓜式添加朋友的站点信息。
 
-![Mizuki Preview](./README.webp)
-
-<table>
-  <tr>
-    <td><img alt="" src="docs/image/1.webp"></td>
-    <td><img alt="" src="docs/image/2.webp"></td>
-    <td><img alt="" src="docs/image/3.webp"></td>
-  <tr>
-  <tr>
-    <td><img alt="" src="docs/image/4.webp"></td>
-    <td><img alt="" src="docs/image/5.webp"></td>
-    <td><img alt="" src="docs/image/6.webp"></td>
-  <tr>
-</table>
-
-## 🚀 NEW: Automatic Resolution Adaptation
-
-> **🎯 Automatic Resolution Algorithm** - Intelligently adapts content layout based on device screen resolution, providing the best viewing experience for all devices
-
-🌏 README Language
-[**English**](./README.md) /
-[**中文**](./README.zh.md) /
-[**日本語**](./README.ja.md) /
-[**繁體中文**](./README.tw.md) /
-
-### 🔧 Component Configuration System Restructuring
-
-- **Unified Configuration Architecture:** Brand new modular component configuration system, supporting dynamic component management and order configuration
-- **Configuration-Driven Component Loading:** Restructured SideBar component, implementing fully configuration-based component loading mechanism
-- **Unified Control Switches:** Removed independent enable switches for music player and announcement components, unified control through sidebarLayoutConfig
-- **Responsive Layout Adaptation:** Components support responsive layouts, automatically adjusting display based on device type
-
-### 📐 Layout System Optimization
-
-- **Dynamic Sidebar Position Adjustment:** Support for left/right sidebar switching, with automatic layout adaptation
-- **Intelligent Article Directory Positioning:** When sidebar is on the right, article navigation automatically moves to the left, providing a better reading experience
-- **Grid Layout Improvements:** Optimized CSS Grid layout, resolving container width anomaly issues
-
-### 🎛️ Configuration File Format Standardization
-
-- **Standardized Configuration Format:** Created unified component configuration file format specifications
-- **Type Safety:** Comprehensive TypeScript type definitions ensuring configuration type safety
-- **Extensibility:** Support for custom component types and configuration options
-
-### 🧹 Code Optimization
-
-- **Test File Cleanup:** Removed unused test configurations and dependencies, reducing project size
-- **Code Structure Optimization:** Improved component architecture, enhancing code maintainability
-- **Performance Improvement:** Optimized component loading logic, improving page rendering performance
+3. **🖼️ 优雅的图片资源管理**
+   - 完美修复并打通了本地静态图片与后端编辑器的链路。在后台写文章时，只需**直接点击工具栏上传图片**或粘贴外链，图片会自动保存到 `public/images/` 目录下，部署后绝不报错。
 
 ---
 
-## ✨ Features
+## 📸 预览 (Screenshots)
 
-### 🎨 Design & Interface
+### 前端效果演示 (Frontend)
+*(此处展示博客前台首页的优美设计)*
+![Frontend Preview](./docs/image/frontend-preview.png)
 
-- [x] Built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com)
-- [x] Smooth animations and page transitions using [Swup](https://swup.js.org/)
-- [x] Light/dark theme switching with system preference detection
-- [x] Customizable theme colors and dynamic banner carousel
-- [x] Fullscreen background images with carousel, opacity, and blur effects
-- [x] Fully responsive design for all devices
-- [x] Beautiful typography with JetBrains Mono font
+### Keystatic 可视化后台 (CMS Backend)
+*(此处展示丰富的内容管理侧边栏与数据集合)*
+![CMS Dashboard](./docs/image/cms-dashboard.png)
 
-### 🔍 Content & Search
+### 沉浸式文章编辑 (Editor)
+*(此处展示带富文本与元数据填写的编辑界面)*
+![Editor Preview](./docs/image/cms-editor.png)
 
-- [x] Advanced search functionality based on [Pagefind](https://pagefind.app/)
-- [x] [Enhanced Markdown features](#-markdown-extensions) with syntax highlighting
-- [x] Interactive table of contents with auto-scrolling
-- [x] RSS feed generation
-- [x] Reading time estimation
-- [x] Article categorization and tagging system
-
-### 📱 Special Pages
-
-- [x] **Anime Tracking Page** - Track anime watching progress and ratings
-- [x] **Friends Page** - Beautiful cards showcasing friend websites
-- [x] **Diary Page** - Share life moments, similar to social media
-- [x] **Archive Page** - Organized timeline view of articles
-- [x] **About Page** - Customizable personal introduction
-
-### 🛠 Technical Features
-
-- [x] **Enhanced code blocks** based on [Expressive Code](https://expressive-code.com/)
-- [x] **Math formula support** with KaTeX rendering
-- [x] **Image optimization** with PhotoSwipe gallery integration
-- [x] **SEO optimization** including sitemaps and meta tags
-- [x] **Performance optimization** with lazy loading and caching
-- [x] **Comment system** with Twikoo integration
-
-## 🚀 Quick Start
-
-### 📦 Installation
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/LyraVoid/Mizuki.git
-   cd Mizuki
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   # Install pnpm if not already installed
-   npm install -g pnpm
-
-   # Install project dependencies
-   pnpm install
-   ```
-
-3. **Configure your blog:**
-   - Edit `src/config.ts` to customize blog settings
-   - Update site information, theme colors, banner images, and social links
-   - Configure feature page functionality
-
-4. **Start the development server:**
-   ```bash
-   pnpm dev
-   ```
-   Your blog will be available at `http://localhost:4321`
-
-### 📝 Content Management
-
-- **Create new posts:** `pnpm new-post <filename>`
-- **Edit posts:** Modify files in `src/content/posts/`
-- **Customize special pages:** Edit files in `src/content/spec/`
-- **Add images:** Place images in `src/assets/` or `public/`
-
-### 🚀 Deployment
-
-Deploy your blog to any static hosting platform:
-
-- **Vercel:** Connect your GitHub repository to Vercel
-- **Netlify:** Deploy directly from GitHub
-- **GitHub Pages:** Use the included GitHub Actions workflow
-- **Cloudflare Pages:** Connect your repository
-
-- **Environment Variable Configuration (Optional):** Refer to `.env.example` for configuration
-
-Before deployment, update the `siteURL` in `src/config.ts`.
-**Not recommended** to commit the `.env` file to Git. The `.env` file should only be used for local debugging or building. For cloud platform deployment, it's recommended to configure via the platform's `environment variables` settings.
-
-## 📝 Post Frontmatter Format
-
-```yaml
 ---
-title: My First Blog Post
-published: 2023-09-09
-description: This is the first post of my new blog.
-image: ./cover.jpg
-tags: [tag1, tag2]
-category: Frontend
-draft: false
-pinned: false
-comment: true
-lang: en # Only set when article language differs from site language in config.ts
----
-```
 
-### Frontmatter Field Descriptions
+## 🚀 快速开始
 
-- **title**: Article title (required)
-- **published**: Publication date (required)
-- **description**: Article description for SEO and previews
-- **image**: Cover image path (relative to article file)
-- **tags**: Array of tags for categorization
-- **category**: Article category
-- **draft**: Set to `true` to hide article in production
-- **pinned**: Set to `true` to pin article to top
-- **comment**: Set to `true` to enable article comment area (requires global comment function enabled)
-- **lang**: Article language (only set when different from site default)
+### 1. 安装与运行
 
-### Pinned Articles Feature
-
-The `pinned` field allows you to pin important articles to the top of your blog list. Pinned articles will always appear before regular articles regardless of their publication date.
-
-**Usage:**
-
-```yaml
-pinned: true  # Pin this article to the top
-pinned: false # Regular article (default)
-```
-
-**Sorting Rules:**
-
-1. Pinned articles appear first, sorted by publication date (newest first)
-2. Regular articles follow, sorted by publication date (newest first)
-
-### Article-Level Comment Control
-
-The `comment` field allows you to individually control the enabling and disabling of the comment area for each article.
-
-**Usage:**
-
-```yaml
-comment: true  # Enable comments (default)
-comment: false # Disable comments
-```
-
-**Note:**
-This feature requires the comment system to be enabled in `src/config.ts` first.
-
-## 🧩 Markdown Extensions
-
-Mizuki supports enhanced features beyond standard GitHub Flavored Markdown:
-
-### 📝 Enhanced Writing
-
-- **Callouts:** Create beautiful annotation boxes using `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]`, etc.
-- **Math Formulas:** Write LaTeX math formulas using `$inline$` and `$$block$$` syntax
-- **Code Highlighting:** Advanced syntax highlighting with line numbers and copy buttons
-- **GitHub Cards:** Embed repository cards using `::github{repo="user/repo"}`
-
-### 🎨 Visual Elements
-
-- **Image Gallery:** Automatic PhotoSwipe integration for image viewing
-- **Collapsible Sections:** Create expandable content blocks
-- **Custom Components:** Enhance content with special directives
-
-### 📊 Content Organization
-
-- **Table of Contents:** Automatically generated from headings with smooth scrolling
-- **Reading Time:** Automatically calculated and displayed
-- **Article Metadata:** Rich frontmatter support with categories and tags
-
-## ⚡ Commands
-
-All commands are run from the project root:
-
-| Command                    | Action                                     |
-| :------------------------- | :----------------------------------------- |
-| `pnpm install`             | Install dependencies                       |
-| `pnpm dev`                 | Start local dev server at `localhost:4321` |
-| `pnpm build`               | Build production site to `./dist/`         |
-| `pnpm preview`             | Preview build locally before deployment    |
-| `pnpm check`               | Run Astro error checking                   |
-| `pnpm format`              | Format code with Prettier                  |
-| `pnpm lint`                | Check and fix code issues                  |
-| `pnpm new-post <filename>` | Create a new blog post                     |
-| `pnpm astro ...`           | Run Astro CLI commands                     |
-
-## 🎯 Configuration Guide
-
-### 🔧 Basic Configuration
-
-Edit `src/config.ts` to customize your blog:
-
-```typescript
-export const siteConfig: SiteConfig = {
-  title: "Your Blog Name",
-  subtitle: "Your Blog Description",
-  lang: "en", // or "zh-CN", "ja", etc.
-  themeColor: {
-    hue: 210, // 0-360, theme hue
-    fixed: false, // Hide theme color picker
-  },
-  banner: {
-    enable: true,
-    src: ["assets/banner/1.webp"], // Banner images
-    carousel: {
-      enable: true,
-      interval: 0.8, // seconds
-    },
-  },
-};
-```
-
-### 📱 Feature Page Configuration
-
-- **Anime Page:** Edit anime list in `src/pages/anime.astro`
-- **Friends Page:** Edit friend data in `src/content/spec/friends.md`
-- **Diary Page:** Edit moments in `src/pages/diary.astro`
-- **About Page:** Edit content in `src/content/spec/about.md`
-
-### 📦 Code-Content Separation (Optional)
-
-Mizuki supports separating code and content into two independent repositories, suitable for team collaboration and large projects.
-
-**Quick Selection**:
-
-| Use Case                    | Configuration                  | For Whom                            |
-| --------------------------- | ------------------------------ | ----------------------------------- |
-| 🆕 **Local Mode** (default) | No configuration, use directly | Beginners, personal blogs           |
-| 🔧 **Separation Mode**      | Set `ENABLE_CONTENT_SYNC=true` | Team collaboration, private content |
-
-**One-Click Enable/Disable**:
+克隆项目并安装依赖：
 
 ```bash
-# Method 1: Local Mode (recommended for beginners)
-# No need to create .env file, run directly
-pnpm dev
-
-# Method 2: Content Separation Mode
-# 1. Copy configuration file
-cp .env.example .env
-
-# 2. Edit .env to enable content separation
-ENABLE_CONTENT_SYNC=true
-CONTENT_REPO_URL=https://github.com/your-username/Mizuki-Content.git
-
-# 3. Sync content
-pnpm run sync-content
+git clone https://github.com/mingdaok/My-blog.git
+cd My-blog
+pnpm install
 ```
 
-**Features**:
+启动本地开发服务器：
 
-- ✅ Supports public and private repositories 🔐
-- ✅ One-click enable/disable without code modification
-- ✅ Auto-sync, pulls latest content automatically before development
+```bash
+pnpm dev
+```
 
-📖 **Detailed Configuration**: [Content Separation Guide](docs/CONTENT_SEPARATION.md)
-🔄 **Migration Tutorial**: [Migrate from Single Repo to Separation Mode](docs/MIGRATION_GUIDE.md)
-📚 **More Documentation**: [Documentation Index](docs/README.md)
+### 2. 进入后台管理
 
-## ✏️ Contributing
+在开发环境启动后，只需在浏览器中访问：
+👉 **`http://localhost:4321/keystatic`** 
 
-Contributions are welcome! Feel free to submit issues and pull requests.
+即可进入本地化运行的 Keystatic 管理面板，开始您的创作！
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+### 3. 部署到 Vercel
 
-## 📄 License
+本项目强烈推荐部署到 [Vercel](https://vercel.com/)：
+1. 将代码推送到 GitHub。
+2. 在 Vercel 中导入该仓库，框架预设选择 `Astro`。
+3. 部署完成后，您即可通过 `您的域名/keystatic` 访问线上后台（线上环境会自动连接 GitHub 仓库，您的任何修改都会自动转化为一次 Commit 并触发重新部署）。
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+---
 
-### Original Project License
+## 鸣谢
 
-This project is based on [Fuwari](https://github.com/saicaca/fuwari), which is licensed under the MIT License. The original copyright notice and permission notice are included in the LICENSE.MIT file in accordance with the MIT License requirements.
-
-## 🙏 Acknowledgements
-
-- Based on the original [Fuwari](https://github.com/saicaca/fuwari) template
-- Inspired by [Yukina](https://github.com/WhitePaper233/yukina) - a beautiful and elegant blog template
-- Some designs are inspired by [Firefly](https://github.com/CuteLeaf/Firefly) & [Twilight](https://github.com/spr-aachen/Twilight) templates
-- Uses [Pio](https://github.com/Dreamer-Paul/Pio) to implement the adorable Live2D mascot plugin
-- Built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com)
-- Icons from [Iconify](https://iconify.design/)
-
-### 🌸 Special Thanks
-
-- **[Fuwari](https://github.com/saicaca/fuwari)** by saicaca - The original template that this project is based on. Thank you for creating such a beautiful and functional template.
-- **[Yukina](https://github.com/WhitePaper233/yukina)** - Thanks for providing design inspiration and creativity that helped shape this project. Yukina is an elegant blog template that demonstrates excellent design principles and user experience.
-- **[Firefly](https://github.com/CuteLeaf/Firefly)** - Thanks for providing excellent layout design ideas. The dual sidebar layout, article dual-column grid layout, and some widget designs and implementations have enriched Mizuki's interface.
-- **[Twilight](https://github.com/spr-aachen/Twilight)** - Thanks for providing inspiration and technical support. Twilight's dynamic wallpaper modes switching system, responsive design and transition effects have greatly enhanced the user experience of Mizuki.
-
-## 🍀 Contributors
-
-Thanks to all contributors for their contributions to this project. If you have any questions or suggestions, please submit an [Issue](https://github.com/LyraVoid/Mizuki/issues) or [Pull Request](https://github.com/LyraVoid/Mizuki/pulls).
-
-<a href="https://github.com/LyraVoid/Mizuki/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=LyraVoid/Mizuki" />
-</a>
-
-## ⭐ Star History
-
-## [![Star History Chart](https://api.star-history.com/svg?repos=LyraVoid/Mizuki&type=Date)](https://star-history.com/#LyraVoid/Mizuki&Date)
-
-⭐ If you find this project helpful, please consider giving it a star!
+- 感谢原作者 [LyraVoid](https://github.com/LyraVoid) 提供的极具美感的 [Mizuki](https://github.com/LyraVoid/Mizuki) 博客模板。
+- 感谢 [Keystatic](https://keystatic.com/) 提供的优雅的内容管理解决方案。
