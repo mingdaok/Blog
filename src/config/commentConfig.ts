@@ -13,7 +13,7 @@ export const commentConfig: CommentConfig = {
 		repo: "mingdaok/My-blog",
 		repoId: "R_kgDOSzmWVA",
 		category: "Announcements",
-		categoryId: "", // 如果评论加载失败，可能需要补充这个字段
+		categoryId: "DIC_kwDOSzmWVM4C-smc", // 如果评论加载失败，可能需要补充这个字段
 		mapping: "pathname",
 		strict: "0",
 		reactionsEnabled: "1",
