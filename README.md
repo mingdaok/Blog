@@ -54,8 +54,8 @@
 克隆项目并安装依赖：
 
 ```bash
-git clone https://github.com/mingdaok/My-blog.git
-cd My-blog
+git clone https://github.com/YourName/YourRepo.git
+cd YourRepo
 pnpm install
 ```
 
@@ -86,7 +86,7 @@ pnpm dev
 1. 打开代码中的 `keystatic.config.ts` 文件。
 2. 找到第 7 行左右的 `repo` 配置：
    ```typescript
-   repo: 'mingdaok/My-blog'
+   repo: 'YourName/YourRepo'
    ```
 3. 将其修改为您自己的 GitHub 仓库名，例如 `zhangsan/my-blog`。
    

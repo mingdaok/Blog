@@ -10,10 +10,10 @@ export const commentConfig: CommentConfig = {
 		lang: SITE_LANG,
 	},
 	giscus: {
-		repo: "mingdaok/My-blog",
-		repoId: "R_kgDOSzmWVA",
+		repo: "YourName/YourRepo",
+		repoId: "YourRepoID",
 		category: "Announcements",
-		categoryId: "DIC_kwDOSzmWVM4C-smc", // 如果评论加载失败，可能需要补充这个字段
+		categoryId: "YourCategoryID", // 如果评论加载失败，可能需要补充这个字段
 		mapping: "pathname",
 		strict: "0",
 		reactionsEnabled: "1",

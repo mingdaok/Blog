@@ -141,13 +141,13 @@ export const navBarConfig: NavBarConfig = {
 			children: [
 				{
 					name: "GitHub",
-					url: "https://github.com/mingdaok",
+					url: "https://github.com/YourName",
 					external: true, // 外部链接，新标签页打开
 					icon: "fa7-brands:github",
 				},
 				{
 					name: "Bilibili",
-					url: "https://space.bilibili.com/38302092?spm_id_from=333.1007.0.0",
+					url: "https://space.bilibili.com/YourUID",
 					external: true,
 					icon: "fa7-brands:bilibili",
 				},

@@ -2,7 +2,7 @@
 title Blog Startup
 echo Starting your blog server...
 
-cd /d "d:\ai\MyBlog"
+cd /d "d:\大创\MyBlog-one"
 
 start http://localhost:3000
 
